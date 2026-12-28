@@ -24,12 +24,12 @@ data:extend(
     name = "advanced-solar",
     energy_required = 30,
     enabled = false,
-    category = category,
+    categories = {category},
     ingredients =
     {
-	  {type = "item", name = "steel-plate", amount = math.floor(5 * difficulty_factor + 0.5)},
-	  {type = "item", name = "electronic-circuit", amount = math.floor(5 * difficulty_factor + 0.5)},
-	  {type = "item", name = "solar-panel", amount = difficulty_cost}
+      {type = "item", name = "steel-plate", amount = math.floor(5 * difficulty_factor + 0.5)},
+      {type = "item", name = "electronic-circuit", amount = math.floor(5 * difficulty_factor + 0.5)},
+      {type = "item", name = "solar-panel", amount = difficulty_cost}
     },
     results = {{type="item", name="advanced-solar", amount=1}}
   }

@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.7.7
+Date: 2026-12-28
+  Fixes:
+    - renamed 'recipe_category' to 'category'
+    - need to rename 'category' to 'categories' and change it to an array ("list")
+---------------------------------------------------------------------------------------------------
 Version: 0.7.6
 Date: 2026-11-5
   Changes:

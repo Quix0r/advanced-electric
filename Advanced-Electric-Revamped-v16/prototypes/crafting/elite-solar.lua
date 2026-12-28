@@ -18,21 +18,19 @@ if mods["space-age"] then
   category = "electronics"
 end
 
-data:extend(
-{
+data:extend({
   {
     type = "recipe",
     name = "elite-solar",
     energy_required = 45,
     enabled = false,
-    category = category,
+    categories = {category},
     ingredients =
     {
-	  {type = "item", name = "steel-plate", amount = math.floor(10 * difficulty_factor + 0.5)},
-	  {type = "item", name = "advanced-circuit", amount = math.floor(10 * difficulty_factor + 0.5)},
-	  {type = "item", name = "advanced-solar", amount = difficulty_cost}
+      {type = "item", name = "steel-plate", amount = math.floor(10 * difficulty_factor + 0.5)},
+      {type = "item", name = "advanced-circuit", amount = math.floor(10 * difficulty_factor + 0.5)},
+      {type = "item", name = "advanced-solar", amount = difficulty_cost}
     },
     results = {{type="item", name="elite-solar", amount=1}}
   }
-}
-)
+})
